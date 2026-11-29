@@ -1,0 +1,1957 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Fauzan Ghazi Alauddin | Economics &amp; Impact Evaluation Researcher</title>
+    <meta name="description" content="Academic personal website of Fauzan Ghazi Alauddin, M.Sc. in Economics (Universitas Gadjah Mada). Research in Development Economics, Labor Economics, Impact Evaluation, Environmental Economics, and Health Economics.">
+
+    <!-- Classic Academic Typography: Source Serif 4, Inter, and JetBrains Mono -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&family=Source+Serif+4:ital,opsz,wght@0,8..60,400;0,8..60,600;0,8..60,700;1,8..60,400&display=swap" rel="stylesheet">
+
+    <style>
+        /* =========================================================
+           1. DESIGN TOKENS & THEME VARIABLES (yuhangpan.com Aesthetic)
+        ========================================================== */
+        :root {
+            --bg-page: #ffffff;
+            --bg-subtle: #f8fafc;
+            --bg-card: #ffffff;
+            --bg-pill: #f1f5f9;
+            --bg-code: #0f172a;
+            --text-primary: #111827;
+            --text-body: #374151;
+            --text-muted: #6b7280;
+            --border-hairline: #e5e7eb;
+            --border-strong: #d1d5db;
+            --accent: #1e3a5f;
+            --accent-hover: #152944;
+            --accent-tint: #eff6ff;
+            --accent-tint-border: #bfdbfe;
+            --badge-amber-bg: #fffbeb;
+            --badge-amber-text: #92400e;
+            --badge-amber-border: #fde68a;
+            --badge-slate-bg: #f1f5f9;
+            --badge-slate-text: #334155;
+            --badge-slate-border: #cbd5e1;
+            --nav-backdrop: rgba(255, 255, 255, 0.94);
+            --shadow-sm: 0 1px 2px rgba(15, 23, 42, 0.04);
+            --radius-md: 8px;
+            --radius-lg: 12px;
+        }
+
+        html.dark {
+            --bg-page: #0f1115;
+            --bg-subtle: #161920;
+            --bg-card: #13161c;
+            --bg-pill: #1e222b;
+            --bg-code: #090b0e;
+            --text-primary: #f3f4f6;
+            --text-body: #d1d5db;
+            --text-muted: #9ca3af;
+            --border-hairline: #27272a;
+            --border-strong: #3f3f46;
+            --accent: #93c5fd;
+            --accent-hover: #bfdbfe;
+            --accent-tint: rgba(30, 58, 95, 0.35);
+            --accent-tint-border: rgba(147, 197, 253, 0.28);
+            --badge-amber-bg: rgba(120, 53, 15, 0.25);
+            --badge-amber-text: #fcd34d;
+            --badge-amber-border: rgba(252, 211, 77, 0.25);
+            --badge-slate-bg: #1e222b;
+            --badge-slate-text: #cbd5e1;
+            --badge-slate-border: #334155;
+            --nav-backdrop: rgba(15, 17, 21, 0.94);
+            --shadow-sm: 0 1px 3px rgba(0, 0, 0, 0.25);
+        }
+
+        /* =========================================================
+           2. RESET & BASE TYPOGRAPHY
+        ========================================================== */
+        *, *::before, *::after {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+        }
+
+        html {
+            scroll-behavior: smooth;
+            font-size: 16px;
+        }
+
+        body {
+            background-color: var(--bg-page);
+            color: var(--text-body);
+            font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+            line-height: 1.68;
+            -webkit-font-smoothing: antialiased;
+            transition: background-color 0.2s ease, color 0.2s ease;
+            overflow-x: hidden;
+        }
+
+        h1, h2, h3, h4, .font-serif {
+            font-family: 'Source Serif 4', Georgia, 'Times New Roman', serif;
+            color: var(--text-primary);
+            letter-spacing: -0.01em;
+        }
+
+        .font-mono {
+            font-family: 'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, monospace;
+        }
+
+        a {
+            color: var(--accent);
+            text-decoration: none;
+            transition: color 0.16s ease, border-color 0.16s ease;
+        }
+
+        a:hover {
+            color: var(--accent-hover);
+        }
+
+        .academic-link {
+            border-bottom: 1px solid transparent;
+        }
+
+        .academic-link:hover {
+            border-bottom-color: var(--accent-hover);
+        }
+
+        /* =========================================================
+           3. LAYOUT CONTAINER & STICKY TOP NAVIGATION
+        ========================================================== */
+        .container {
+            width: 100%;
+            max-width: 960px;
+            margin: 0 auto;
+            padding: 0 1.5rem;
+        }
+
+        .site-header {
+            position: sticky;
+            top: 0;
+            z-index: 50;
+            background-color: var(--nav-backdrop);
+            backdrop-filter: blur(8px);
+            -webkit-backdrop-filter: blur(8px);
+            border-bottom: 1px solid var(--border-hairline);
+        }
+
+        .nav-inner {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            min-height: 4rem;
+            gap: 1rem;
+        }
+
+        .brand-link {
+            font-family: 'Source Serif 4', Georgia, serif;
+            font-size: 1.25rem;
+            font-weight: 700;
+            color: var(--text-primary);
+            white-space: nowrap;
+        }
+
+        .brand-link:hover {
+            color: var(--accent);
+        }
+
+        .nav-right {
+            display: flex;
+            align-items: center;
+            gap: 1.25rem;
+        }
+
+        .nav-links {
+            display: flex;
+            align-items: center;
+            gap: 1.35rem;
+            font-size: 0.9rem;
+            font-weight: 500;
+        }
+
+        .nav-links a {
+            color: var(--text-body);
+            padding: 0.35rem 0;
+        }
+
+        .nav-links a:hover {
+            color: var(--accent);
+        }
+
+        .nav-links a.nav-cv {
+            color: var(--accent);
+            font-weight: 600;
+            display: inline-flex;
+            align-items: center;
+            gap: 0.25rem;
+        }
+
+        .nav-controls {
+            display: flex;
+            align-items: center;
+            gap: 0.45rem;
+        }
+
+        .icon-btn {
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            min-height: 2.25rem;
+            min-width: 2.25rem;
+            padding: 0.4rem 0.65rem;
+            border: 1px solid var(--border-hairline);
+            border-radius: var(--radius-md);
+            background-color: var(--bg-card);
+            color: var(--text-primary);
+            font-family: 'Inter', sans-serif;
+            font-size: 0.75rem;
+            font-weight: 600;
+            cursor: pointer;
+            transition: background-color 0.16s ease, border-color 0.16s ease;
+        }
+
+        .icon-btn:hover {
+            background-color: var(--bg-subtle);
+            border-color: var(--border-strong);
+        }
+
+        .mobile-menu-btn {
+            display: none;
+        }
+
+        .mobile-drawer {
+            display: none;
+            border-top: 1px solid var(--border-hairline);
+            background-color: var(--bg-page);
+            padding: 0.75rem 1.5rem 1rem;
+        }
+
+        .mobile-drawer.open {
+            display: block;
+        }
+
+        .mobile-drawer a {
+            display: block;
+            padding: 0.6rem 0;
+            font-size: 0.95rem;
+            font-weight: 500;
+            color: var(--text-body);
+            border-bottom: 1px solid var(--border-hairline);
+        }
+
+        .mobile-drawer a:last-child {
+            border-bottom: none;
+            color: var(--accent);
+            font-weight: 600;
+        }
+
+        /* =========================================================
+           4. HERO / TWO-COLUMN PROFILE SECTION
+        ========================================================== */
+        main {
+            padding-top: 2.75rem;
+            padding-bottom: 3rem;
+        }
+
+        .section-block {
+            padding-bottom: 3.25rem;
+            margin-bottom: 3.25rem;
+            border-bottom: 1px solid var(--border-hairline);
+            scroll-margin-top: 5.25rem;
+        }
+
+        .section-block:last-child {
+            border-bottom: none;
+            margin-bottom: 0;
+            padding-bottom: 1rem;
+        }
+
+        .hero-grid {
+            display: grid;
+            grid-template-columns: 240px 1fr;
+            gap: 2.75rem;
+            align-items: start;
+        }
+
+        /* Left Profile Column */
+        .profile-sidebar {
+            display: flex;
+            flex-direction: column;
+            align-items: flex-start;
+        }
+
+        .portrait-frame {
+            width: 100%;
+            max-width: 220px;
+            aspect-ratio: 3 / 4;
+            border-radius: var(--radius-lg);
+            overflow: hidden;
+            border: 1px solid var(--border-hairline);
+            background-color: var(--bg-subtle);
+            box-shadow: var(--shadow-sm);
+            margin-bottom: 1.25rem;
+            position: relative;
+        }
+
+        .portrait-frame img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            object-position: top center;
+            display: block;
+        }
+
+        .portrait-fallback {
+            width: 100%;
+            height: 100%;
+            display: none;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+            background: linear-gradient(180deg, var(--bg-subtle) 0%, var(--bg-pill) 100%);
+            color: var(--accent);
+            text-align: center;
+            padding: 1rem;
+        }
+
+        .portrait-fallback.visible {
+            display: flex;
+        }
+
+        .portrait-fallback-initials {
+            font-family: 'Source Serif 4', Georgia, serif;
+            font-size: 2.1rem;
+            font-weight: 700;
+            letter-spacing: 0.08em;
+            line-height: 1.1;
+            margin-top: 0.4rem;
+        }
+
+        .contact-list {
+            list-style: none;
+            width: 100%;
+            display: flex;
+            flex-direction: column;
+            gap: 0.55rem;
+            font-size: 0.83rem;
+            color: var(--text-body);
+            margin-bottom: 1.25rem;
+        }
+
+        .contact-list li {
+            display: flex;
+            align-items: flex-start;
+            gap: 0.55rem;
+            line-height: 1.45;
+            word-break: break-word;
+        }
+
+        .contact-list svg {
+            width: 15px;
+            height: 15px;
+            flex-shrink: 0;
+            margin-top: 0.2rem;
+            color: var(--text-muted);
+        }
+
+        .profile-actions {
+            display: flex;
+            flex-direction: column;
+            gap: 0.55rem;
+            width: 100%;
+            max-width: 220px;
+        }
+
+        .btn-primary, .btn-secondary {
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            gap: 0.45rem;
+            width: 100%;
+            min-height: 2.5rem;
+            padding: 0.55rem 0.95rem;
+            border-radius: var(--radius-md);
+            font-size: 0.84rem;
+            font-weight: 600;
+            text-align: center;
+            transition: all 0.16s ease;
+        }
+
+        .btn-primary {
+            background-color: var(--accent);
+            color: #ffffff;
+            border: 1px solid var(--accent);
+        }
+
+        html.dark .btn-primary {
+            color: #0f1115;
+        }
+
+        .btn-primary:hover {
+            background-color: var(--accent-hover);
+            border-color: var(--accent-hover);
+            color: #ffffff;
+        }
+
+        html.dark .btn-primary:hover {
+            color: #0f1115;
+        }
+
+        .btn-secondary {
+            background-color: var(--bg-card);
+            color: var(--text-primary);
+            border: 1px solid var(--border-strong);
+        }
+
+        .btn-secondary:hover {
+            background-color: var(--bg-subtle);
+            color: var(--accent);
+            border-color: var(--accent);
+        }
+
+        /* Right Profile Column */
+        .hero-name {
+            font-size: 2.15rem;
+            font-weight: 700;
+            line-height: 1.2;
+            margin-bottom: 0.35rem;
+        }
+
+        .hero-subtitle {
+            font-size: 0.98rem;
+            font-weight: 500;
+            color: var(--accent);
+            margin-bottom: 1.25rem;
+        }
+
+        .bio-text {
+            font-size: 0.96rem;
+            line-height: 1.75;
+            color: var(--text-body);
+            margin-bottom: 1.35rem;
+        }
+
+        .interests-group {
+            margin-bottom: 1.65rem;
+        }
+
+        .sub-label {
+            font-family: 'Source Serif 4', Georgia, serif;
+            font-size: 1rem;
+            font-weight: 700;
+            color: var(--text-primary);
+            margin-bottom: 0.6rem;
+        }
+
+        .tag-list {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 0.45rem;
+        }
+
+        .interest-tag {
+            display: inline-block;
+            padding: 0.28rem 0.7rem;
+            border-radius: 9999px;
+            font-size: 0.8rem;
+            font-weight: 500;
+            background-color: var(--bg-pill);
+            color: var(--text-primary);
+            border: 1px solid var(--border-hairline);
+        }
+
+        /* Compact News & Updates Box */
+        .news-box {
+            background-color: var(--bg-subtle);
+            border: 1px solid var(--border-hairline);
+            border-radius: var(--radius-lg);
+            padding: 1.15rem 1.3rem;
+        }
+
+        .news-title {
+            font-family: 'Source Serif 4', Georgia, serif;
+            font-size: 1.02rem;
+            font-weight: 700;
+            color: var(--text-primary);
+            margin-bottom: 0.75rem;
+            display: flex;
+            align-items: center;
+            gap: 0.5rem;
+        }
+
+        .news-dot {
+            width: 7px;
+            height: 7px;
+            border-radius: 50%;
+            background-color: var(--accent);
+            display: inline-block;
+        }
+
+        .news-list {
+            list-style: none;
+            display: flex;
+            flex-direction: column;
+            gap: 0.65rem;
+            font-size: 0.86rem;
+            line-height: 1.58;
+        }
+
+        .news-item {
+            display: flex;
+            align-items: baseline;
+            gap: 0.85rem;
+        }
+
+        .news-date {
+            font-family: 'JetBrains Mono', monospace;
+            font-size: 0.76rem;
+            font-weight: 500;
+            color: var(--accent);
+            min-width: 4.5rem;
+            flex-shrink: 0;
+        }
+
+        /* =========================================================
+           5. SECTION HEADERS & RESEARCH / PUBLICATIONS
+        ========================================================== */
+        .section-header {
+            display: flex;
+            flex-wrap: wrap;
+            align-items: flex-end;
+            justify-content: space-between;
+            gap: 1rem;
+            margin-bottom: 1.65rem;
+        }
+
+        .section-title {
+            font-size: 1.6rem;
+            font-weight: 700;
+            line-height: 1.25;
+        }
+
+        .section-desc {
+            font-size: 0.9rem;
+            color: var(--text-muted);
+            margin-top: 0.25rem;
+        }
+
+        .filter-bar {
+            display: inline-flex;
+            flex-wrap: wrap;
+            gap: 0.3rem;
+            background-color: var(--bg-subtle);
+            padding: 0.28rem;
+            border-radius: var(--radius-md);
+            border: 1px solid var(--border-hairline);
+        }
+
+        .filter-btn {
+            padding: 0.42rem 0.78rem;
+            min-height: 2.1rem;
+            border: none;
+            border-radius: 6px;
+            background: transparent;
+            color: var(--text-muted);
+            font-family: 'Inter', sans-serif;
+            font-size: 0.8rem;
+            font-weight: 500;
+            cursor: pointer;
+            transition: all 0.15s ease;
+        }
+
+        .filter-btn:hover {
+            color: var(--text-primary);
+        }
+
+        .filter-btn.active {
+            background-color: var(--bg-card);
+            color: var(--text-primary);
+            font-weight: 600;
+            box-shadow: var(--shadow-sm);
+            border: 1px solid var(--border-hairline);
+        }
+
+        .pub-list {
+            display: flex;
+            flex-direction: column;
+            gap: 1.15rem;
+        }
+
+        .pub-card {
+            background-color: var(--bg-card);
+            border: 1px solid var(--border-hairline);
+            border-radius: var(--radius-lg);
+            padding: 1.3rem 1.45rem;
+            transition: border-color 0.18s ease;
+        }
+
+        .pub-card:hover {
+            border-color: var(--border-strong);
+        }
+
+        .pub-badge {
+            display: inline-block;
+            font-family: 'JetBrains Mono', monospace;
+            font-size: 0.73rem;
+            font-weight: 500;
+            padding: 0.18rem 0.55rem;
+            border-radius: 5px;
+            margin-bottom: 0.55rem;
+            border: 1px solid transparent;
+        }
+
+        .badge-book {
+            background-color: var(--accent-tint);
+            color: var(--accent);
+            border-color: var(--accent-tint-border);
+        }
+
+        .badge-review {
+            background-color: var(--badge-amber-bg);
+            color: var(--badge-amber-text);
+            border-color: var(--badge-amber-border);
+        }
+
+        .badge-wip {
+            background-color: var(--badge-slate-bg);
+            color: var(--badge-slate-text);
+            border-color: var(--badge-slate-border);
+        }
+
+        .pub-title {
+            font-family: 'Source Serif 4', Georgia, serif;
+            font-size: 1.12rem;
+            font-weight: 700;
+            line-height: 1.4;
+            color: var(--text-primary);
+            margin-bottom: 0.4rem;
+        }
+
+        .pub-authors {
+            font-size: 0.89rem;
+            color: var(--text-body);
+            margin-bottom: 0.3rem;
+        }
+
+        .pub-authors strong {
+            color: var(--text-primary);
+            font-weight: 600;
+        }
+
+        .pub-venue {
+            font-size: 0.85rem;
+            color: var(--text-muted);
+            line-height: 1.55;
+        }
+
+        .pub-actions {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 0.5rem;
+            margin-top: 0.85rem;
+        }
+
+        .pub-toggle-btn {
+            font-family: 'JetBrains Mono', monospace;
+            font-size: 0.76rem;
+            font-weight: 500;
+            padding: 0.35rem 0.68rem;
+            min-height: 2rem;
+            border-radius: 6px;
+            border: 1px solid var(--border-strong);
+            background-color: var(--bg-card);
+            color: var(--text-body);
+            cursor: pointer;
+            transition: all 0.15s ease;
+        }
+
+        .pub-toggle-btn:hover, .pub-toggle-btn.open {
+            border-color: var(--accent);
+            color: var(--accent);
+            background-color: var(--accent-tint);
+        }
+
+        .pub-panel {
+            display: none;
+            margin-top: 0.85rem;
+            border-radius: var(--radius-md);
+            animation: fadeIn 0.18s ease;
+        }
+
+        .pub-panel.open {
+            display: block;
+        }
+
+        @keyframes fadeIn {
+            from { opacity: 0; transform: translateY(-3px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+
+        .abstract-panel {
+            background-color: var(--bg-subtle);
+            border: 1px solid var(--border-hairline);
+            border-left: 3px solid var(--accent);
+            padding: 0.95rem 1.1rem;
+            font-size: 0.87rem;
+            line-height: 1.68;
+            color: var(--text-body);
+        }
+
+        .abstract-label {
+            display: block;
+            font-family: 'JetBrains Mono', monospace;
+            font-size: 0.7rem;
+            text-transform: uppercase;
+            letter-spacing: 0.06em;
+            color: var(--text-muted);
+            margin-bottom: 0.35rem;
+        }
+
+        .bibtex-panel {
+            background-color: var(--bg-code);
+            color: #e2e8f0;
+            padding: 0.95rem 1.1rem;
+            position: relative;
+            border: 1px solid #1e293b;
+        }
+
+        .bibtex-pre {
+            font-family: 'JetBrains Mono', monospace;
+            font-size: 0.77rem;
+            line-height: 1.55;
+            white-space: pre-wrap;
+            overflow-x: auto;
+            padding-right: 5.5rem;
+        }
+
+        .copy-bib-btn {
+            position: absolute;
+            top: 0.65rem;
+            right: 0.65rem;
+            padding: 0.32rem 0.65rem;
+            min-height: 1.9rem;
+            border-radius: 5px;
+            border: 1px solid #334155;
+            background-color: #1e293b;
+            color: #f8fafc;
+            font-family: 'Inter', sans-serif;
+            font-size: 0.72rem;
+            font-weight: 600;
+            cursor: pointer;
+            transition: background-color 0.15s ease;
+        }
+
+        .copy-bib-btn:hover {
+            background-color: #334155;
+        }
+
+        /* =========================================================
+           6. EXPERIENCE & EDUCATION TIMELINE
+        ========================================================== */
+        .exp-edu-grid {
+            display: grid;
+            grid-template-columns: 1fr;
+            gap: 2.5rem;
+        }
+
+        .subsection-heading {
+            font-size: 1.2rem;
+            font-weight: 700;
+            padding-bottom: 0.55rem;
+            border-bottom: 1px solid var(--border-hairline);
+            margin-bottom: 1.35rem;
+        }
+
+        .timeline {
+            position: relative;
+            border-left: 2px solid var(--border-hairline);
+            margin-left: 0.45rem;
+            padding-left: 1.5rem;
+            display: flex;
+            flex-direction: column;
+            gap: 1.75rem;
+        }
+
+        .timeline-item {
+            position: relative;
+        }
+
+        .timeline-dot {
+            position: absolute;
+            left: -1.88rem;
+            top: 0.4rem;
+            width: 10px;
+            height: 10px;
+            border-radius: 50%;
+            background-color: var(--border-strong);
+            box-shadow: 0 0 0 4px var(--bg-page);
+        }
+
+        .timeline-dot.current {
+            background-color: var(--accent);
+        }
+
+        .timeline-header {
+            display: flex;
+            flex-wrap: wrap;
+            align-items: baseline;
+            justify-content: space-between;
+            gap: 0.5rem;
+        }
+
+        .timeline-role {
+            font-family: 'Source Serif 4', Georgia, serif;
+            font-size: 1.06rem;
+            font-weight: 700;
+            color: var(--text-primary);
+        }
+
+        .timeline-date {
+            font-family: 'JetBrains Mono', monospace;
+            font-size: 0.77rem;
+            font-weight: 500;
+            color: var(--accent);
+        }
+
+        .timeline-org {
+            font-size: 0.9rem;
+            font-weight: 500;
+            color: var(--text-body);
+            margin-top: 0.15rem;
+        }
+
+        .timeline-meta {
+            font-size: 0.81rem;
+            color: var(--text-muted);
+            margin-top: 0.2rem;
+        }
+
+        .timeline-bullets {
+            margin-top: 0.55rem;
+            padding-left: 1.15rem;
+            font-size: 0.89rem;
+            line-height: 1.65;
+            color: var(--text-body);
+            display: flex;
+            flex-direction: column;
+            gap: 0.35rem;
+        }
+
+        .edu-grid {
+            display: grid;
+            grid-template-columns: repeat(2, 1fr);
+            gap: 1.15rem;
+        }
+
+        .edu-card {
+            background-color: var(--bg-subtle);
+            border: 1px solid var(--border-hairline);
+            border-radius: var(--radius-lg);
+            padding: 1.15rem 1.25rem;
+        }
+
+        .edu-degree {
+            font-family: 'Source Serif 4', Georgia, serif;
+            font-size: 1.03rem;
+            font-weight: 700;
+            color: var(--text-primary);
+        }
+
+        .edu-inst {
+            font-size: 0.88rem;
+            color: var(--text-body);
+            margin-top: 0.2rem;
+        }
+
+        .edu-meta {
+            font-family: 'JetBrains Mono', monospace;
+            font-size: 0.77rem;
+            color: var(--accent);
+            margin-top: 0.4rem;
+        }
+
+        /* =========================================================
+           7. GRANTS, TRAINING, SKILLS & REFERENCES
+        ========================================================== */
+        .grants-skills-grid {
+            display: grid;
+            grid-template-columns: 1.35fr 1fr;
+            gap: 2rem;
+            align-items: start;
+        }
+
+        .grant-list {
+            list-style: none;
+            display: flex;
+            flex-direction: column;
+            gap: 1.1rem;
+        }
+
+        .grant-item {
+            display: flex;
+            justify-content: space-between;
+            align-items: flex-start;
+            gap: 1rem;
+            padding-bottom: 1rem;
+            border-bottom: 1px solid var(--border-hairline);
+        }
+
+        .grant-item:last-child {
+            border-bottom: none;
+            padding-bottom: 0;
+        }
+
+        .grant-title {
+            font-weight: 600;
+            font-size: 0.93rem;
+            color: var(--text-primary);
+        }
+
+        .grant-desc {
+            font-size: 0.86rem;
+            color: var(--text-body);
+            margin-top: 0.2rem;
+            line-height: 1.55;
+        }
+
+        .grant-year {
+            font-family: 'JetBrains Mono', monospace;
+            font-size: 0.78rem;
+            font-weight: 600;
+            color: var(--accent);
+            flex-shrink: 0;
+        }
+
+        .skills-card {
+            background-color: var(--bg-subtle);
+            border: 1px solid var(--border-hairline);
+            border-radius: var(--radius-lg);
+            padding: 1.35rem;
+            display: flex;
+            flex-direction: column;
+            gap: 1.15rem;
+        }
+
+        .skill-group-label {
+            font-size: 0.73rem;
+            font-weight: 700;
+            text-transform: uppercase;
+            letter-spacing: 0.06em;
+            color: var(--text-muted);
+            margin-bottom: 0.45rem;
+        }
+
+        .skill-pills {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 0.4rem;
+        }
+
+        .skill-pill {
+            font-family: 'JetBrains Mono', monospace;
+            font-size: 0.77rem;
+            padding: 0.26rem 0.6rem;
+            border-radius: 6px;
+            background-color: var(--bg-card);
+            border: 1px solid var(--border-hairline);
+            color: var(--text-primary);
+        }
+
+        .ref-grid {
+            display: grid;
+            grid-template-columns: repeat(2, 1fr);
+            gap: 1.15rem;
+            margin-top: 2.25rem;
+        }
+
+        .ref-card {
+            background-color: var(--bg-card);
+            border: 1px solid var(--border-hairline);
+            border-radius: var(--radius-lg);
+            padding: 1.15rem 1.25rem;
+        }
+
+        .ref-name {
+            font-family: 'Source Serif 4', Georgia, serif;
+            font-size: 1.02rem;
+            font-weight: 700;
+            color: var(--text-primary);
+        }
+
+        .ref-role {
+            font-size: 0.86rem;
+            color: var(--text-body);
+            margin-top: 0.2rem;
+        }
+
+        .ref-dept {
+            font-size: 0.81rem;
+            color: var(--text-muted);
+            margin-top: 0.1rem;
+        }
+
+        .ref-email {
+            display: inline-flex;
+            align-items: center;
+            gap: 0.4rem;
+            margin-top: 0.65rem;
+            padding-top: 0.55rem;
+            border-top: 1px solid var(--border-hairline);
+            width: 100%;
+            font-family: 'JetBrains Mono', monospace;
+            font-size: 0.79rem;
+        }
+
+        /* =========================================================
+           8. MINIMALIST ACADEMIC FOOTER
+        ========================================================== */
+        .site-footer {
+            border-top: 1px solid var(--border-hairline);
+            padding: 1.75rem 0;
+            font-size: 0.8rem;
+            color: var(--text-muted);
+        }
+
+        .footer-inner {
+            display: flex;
+            flex-wrap: wrap;
+            align-items: center;
+            justify-content: space-between;
+            gap: 0.75rem;
+        }
+
+        /* =========================================================
+           9. RESPONSIVE BREAKPOINTS & PRINT STYLES
+        ========================================================== */
+        @media (max-width: 780px) {
+            .nav-links {
+                display: none;
+            }
+            .mobile-menu-btn {
+                display: inline-flex;
+            }
+            .hero-grid {
+                grid-template-columns: 1fr;
+                gap: 1.75rem;
+            }
+            .profile-sidebar {
+                align-items: center;
+                text-align: center;
+            }
+            .contact-list {
+                align-items: center;
+            }
+            .contact-list li {
+                justify-content: center;
+            }
+            .grants-skills-grid {
+                grid-template-columns: 1fr;
+            }
+            .edu-grid, .ref-grid {
+                grid-template-columns: 1fr;
+            }
+        }
+
+        @media (max-width: 480px) {
+            .container {
+                padding: 0 1.1rem;
+            }
+            .hero-name {
+                font-size: 1.75rem;
+            }
+            .news-item {
+                flex-direction: column;
+                gap: 0.15rem;
+            }
+            .bibtex-pre {
+                padding-right: 0;
+                padding-top: 2.1rem;
+            }
+        }
+
+        @media print {
+            .site-header, .filter-bar, .pub-actions, .profile-actions {
+                display: none !important;
+            }
+            .pub-panel.abstract-panel {
+                display: block !important;
+            }
+            body {
+                background: #ffffff !important;
+                color: #111827 !important;
+            }
+        }
+    </style>
+</head>
+<body>
+
+    <!-- =========================================================
+         STICKY MINIMALIST TOP NAVIGATION BAR
+    ========================================================== -->
+    <header class="site-header">
+        <div class="container nav-inner">
+            <a href="#about" class="brand-link">Fauzan Ghazi Alauddin</a>
+
+            <div class="nav-right">
+                <nav class="nav-links" aria-label="Primary Navigation">
+                    <a href="#about" data-i18n="nav_about">About</a>
+                    <a href="#research" data-i18n="nav_research">Research</a>
+                    <a href="#experience" data-i18n="nav_experience">Experience</a>
+                    <a href="#grants" data-i18n="nav_grants">Grants &amp; Skills</a>
+                    <a href="Fauzan CV.pdf" target="_blank" rel="noopener" class="nav-cv">
+                        <span>CV</span>
+                        <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/><polyline points="15 3 21 3 21 9"/><line x1="10" y1="14" x2="21" y2="3"/></svg>
+                    </a>
+                </nav>
+
+                <div class="nav-controls">
+                    <button type="button" id="lang-toggle" class="icon-btn" aria-label="Toggle Language EN / ID" title="Switch Language (English / Bahasa Indonesia)">
+                        EN / ID
+                    </button>
+                    <button type="button" id="theme-toggle" class="icon-btn" aria-label="Toggle Light or Dark Theme" title="Toggle Light / Dark Mode">
+                        <svg id="icon-moon" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3a6 6 0 0 0 9 9 9 9 0 1 1-9-9Z"/></svg>
+                        <svg id="icon-sun" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="#fbbf24" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="display:none;"><circle cx="12" cy="12" r="4"/><path d="M12 2v2"/><path d="M12 20v2"/><path d="m4.93 4.93 1.41 1.41"/><path d="m17.66 17.66 1.41 1.41"/><path d="M2 12h2"/><path d="M20 12h2"/><path d="m6.34 17.66-1.41 1.41"/><path d="m19.07 4.93-1.41 1.41"/></svg>
+                    </button>
+                    <button type="button" id="mobile-menu-btn" class="icon-btn mobile-menu-btn" aria-label="Open Navigation Menu" aria-expanded="false">
+                        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="4" y1="12" x2="20" y2="12"/><line x1="4" y1="6" x2="20" y2="6"/><line x1="4" y1="18" x2="20" y2="18"/></svg>
+                    </button>
+                </div>
+            </div>
+        </div>
+
+        <!-- Mobile Dropdown Navigation -->
+        <nav id="mobile-drawer" class="mobile-drawer" aria-label="Mobile Navigation">
+            <a href="#about" data-i18n="nav_about">About</a>
+            <a href="#research" data-i18n="nav_research">Research</a>
+            <a href="#experience" data-i18n="nav_experience">Experience</a>
+            <a href="#grants" data-i18n="nav_grants">Grants &amp; Skills</a>
+            <a href="Fauzan CV.pdf" target="_blank" rel="noopener">CV (PDF) &nearr;</a>
+        </nav>
+    </header>
+
+    <!-- =========================================================
+         MAIN ACADEMIC CONTENT
+    ========================================================== -->
+    <main class="container">
+
+        <!-- =====================================================
+             1. HERO / PROFILE SECTION
+        ====================================================== -->
+        <section id="about" class="section-block">
+            <div class="hero-grid">
+                <!-- Left Column: Portrait, Contact Details, Action Buttons -->
+                <aside class="profile-sidebar">
+                    <div class="portrait-frame">
+                        <img id="portrait-img" src="Foto wisuda.jpg" alt="Fauzan Ghazi Alauddin">
+                        <div id="portrait-fallback" class="portrait-fallback" aria-hidden="true">
+                            <svg width="64" height="64" viewBox="0 0 100 100" fill="none">
+                                <circle cx="50" cy="36" r="18" stroke="currentColor" stroke-width="3.5" fill="currentColor" fill-opacity="0.1"/>
+                                <path d="M20 86C20 69.4315 33.4315 56 50 56C66.5685 56 80 69.4315 80 86" stroke="currentColor" stroke-width="3.5" stroke-linecap="round" fill="currentColor" fill-opacity="0.06"/>
+                            </svg>
+                            <span class="portrait-fallback-initials">FGA</span>
+                        </div>
+                    </div>
+
+                    <ul class="contact-list">
+                        <li>
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0Z"/><circle cx="12" cy="10" r="3"/></svg>
+                            <span>Yogyakarta, Indonesia</span>
+                        </li>
+                        <li>
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect width="20" height="16" x="2" y="4" rx="2"/><path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"/></svg>
+                            <a href="mailto:fauzan.ghazi@gmail.com" class="academic-link">fauzan.ghazi@gmail.com</a>
+                        </li>
+                        <li>
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect width="20" height="16" x="2" y="4" rx="2"/><path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"/></svg>
+                            <a href="mailto:fauzan.gh@yahoo.com" class="academic-link">fauzan.gh@yahoo.com</a>
+                        </li>
+                        <li>
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+                            <span>+62 813-9165-5940</span>
+                        </li>
+                    </ul>
+
+                    <div class="profile-actions">
+                        <a href="Fauzan CV.pdf" target="_blank" rel="noopener" class="btn-primary">
+                            <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="7 10 12 15 17 10"/><line x1="12" y1="15" x2="12" y2="3"/></svg>
+                            <span data-i18n="btn_cv">Download CV (PDF)</span>
+                        </a>
+                        <a href="mailto:fauzan.ghazi@gmail.com" class="btn-secondary">
+                            <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect width="20" height="16" x="2" y="4" rx="2"/><path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"/></svg>
+                            <span data-i18n="btn_email">Email Me</span>
+                        </a>
+                    </div>
+                </aside>
+
+                <!-- Right Column: Name, Subtitle, Biography, Research Interests, News Box -->
+                <div>
+                    <h1 class="hero-name">Fauzan Ghazi Alauddin</h1>
+                    <p class="hero-subtitle" data-i18n="hero_subtitle">
+                        M.Sc. in Economics &middot; Research Assistant &amp; Administrator, FEB Universitas Gadjah Mada
+                    </p>
+
+                    <p class="bio-text" data-i18n="hero_bio">
+                        Master of Science in Economics graduate from Universitas Gadjah Mada with a strong research background in Development Economics, Labor Economics, and Impact Evaluation. Experienced in microdata analysis using causal inference methods, with emerging research interests in Environmental and Health Economics. Aspiring academic seeking a lecturer role to contribute to student mentorship and empirical economic research.
+                    </p>
+
+                    <div class="interests-group">
+                        <h2 class="sub-label" data-i18n="interests_label">Research Interests</h2>
+                        <div class="tag-list">
+                            <span class="interest-tag" data-i18n="tag_dev">Development Economics</span>
+                            <span class="interest-tag" data-i18n="tag_labor">Labor Economics</span>
+                            <span class="interest-tag" data-i18n="tag_impact">Impact Evaluation &amp; Causal Inference</span>
+                            <span class="interest-tag" data-i18n="tag_env">Environmental Economics</span>
+                            <span class="interest-tag" data-i18n="tag_health">Health Economics</span>
+                        </div>
+                    </div>
+
+                    <!-- Classic yuhangpan.com Compact News & Updates Box -->
+                    <div class="news-box">
+                        <h2 class="news-title">
+                            <span class="news-dot"></span>
+                            <span data-i18n="news_heading">News &amp; Updates</span>
+                        </h2>
+                        <ul class="news-list">
+                            <li class="news-item">
+                                <span class="news-date">2026</span>
+                                <span data-i18n="news_1">Awarded FEB UGM Faculty Research Grant on <em>Islamic Education and Mental Health</em> and joined as Research Assistant at FEB Universitas Gadjah Mada.</span>
+                            </li>
+                            <li class="news-item">
+                                <span class="news-date">2026</span>
+                                <span data-i18n="news_2">Two co-authored working papers on financial inclusion, food insecurity, and digitalization across Asian countries currently under peer review.</span>
+                            </li>
+                            <li class="news-item">
+                                <span class="news-date">Aug 2025</span>
+                                <span data-i18n="news_3">Published book chapter <em>"Evaluating the Impact of Prakerja Program on Income and Employment: Evidence from Sakernas Data"</em> in <strong>Springer Nature</strong>.</span>
+                            </li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- =====================================================
+             2. RESEARCH & PUBLICATIONS SECTION
+        ====================================================== -->
+        <section id="research" class="section-block">
+            <div class="section-header">
+                <div>
+                    <h2 class="section-title" data-i18n="research_title">Research &amp; Publications</h2>
+                    <p class="section-desc" data-i18n="research_desc">
+                        Published book chapters, working papers under review, and ongoing empirical research.
+                    </p>
+                </div>
+
+                <div id="filter-bar" class="filter-bar" role="tablist" aria-label="Filter publications by status">
+                    <!-- Rendered dynamically via JS -->
+                </div>
+            </div>
+
+            <div id="pub-list" class="pub-list">
+                <!-- Rendered dynamically via JS -->
+            </div>
+        </section>
+
+        <!-- =====================================================
+             3. EXPERIENCE & EDUCATION SECTION
+        ====================================================== -->
+        <section id="experience" class="section-block">
+            <div class="section-header">
+                <div>
+                    <h2 class="section-title" data-i18n="exp_edu_title">Experience &amp; Education</h2>
+                    <p class="section-desc" data-i18n="exp_edu_desc">
+                        Academic research appointments, policy advisory experience, and academic degrees.
+                    </p>
+                </div>
+            </div>
+
+            <div class="exp-edu-grid">
+                <!-- Academic & Research Experience Timeline -->
+                <div>
+                    <h3 class="subsection-heading" data-i18n="exp_sub">Academic &amp; Research Experience</h3>
+                    <div class="timeline">
+                        <!-- Role 1 -->
+                        <article class="timeline-item">
+                            <span class="timeline-dot current"></span>
+                            <div class="timeline-header">
+                                <h4 class="timeline-role" data-i18n="role1_title">Research Assistant</h4>
+                                <span class="timeline-date" data-i18n="role1_date">15 April 2026 – Present</span>
+                            </div>
+                            <p class="timeline-org">Faculty of Economics and Business, Universitas Gadjah Mada</p>
+                            <p class="timeline-meta" data-i18n="role1_sup">
+                                Supervisors: Heni Wahyuni, S.E., M.Ec.Dev., Ph.D. &amp; Eny Sulistyaningrum, S.E., M.A., Ph.D.
+                            </p>
+                            <ul class="timeline-bullets">
+                                <li data-i18n="role1_b1">Conducted end-to-end research analysis on the impact of Islamic education attendance on mental health, covering data entry, data cleaning, econometric analysis, and manuscript preparation.</li>
+                            </ul>
+                        </article>
+
+                        <!-- Role 2 -->
+                        <article class="timeline-item">
+                            <span class="timeline-dot current"></span>
+                            <div class="timeline-header">
+                                <h4 class="timeline-role" data-i18n="role2_title">Research Administrator</h4>
+                                <span class="timeline-date" data-i18n="role2_date">30 July 2025 – 30 April 2027</span>
+                            </div>
+                            <p class="timeline-org">Faculty of Economics and Business, Universitas Gadjah Mada</p>
+                            <p class="timeline-meta" data-i18n="role2_sup">
+                                Supervisor: Eny Sulistyaningrum, S.E., M.A., Ph.D.
+                            </p>
+                            <ul class="timeline-bullets">
+                                <li data-i18n="role2_b1">Managed project reporting, financial administration, and institutional coordination with partner universities and external stakeholders.</li>
+                            </ul>
+                        </article>
+
+                        <!-- Role 3 -->
+                        <article class="timeline-item">
+                            <span class="timeline-dot"></span>
+                            <div class="timeline-header">
+                                <h4 class="timeline-role" data-i18n="role3_title">Expert Assistant</h4>
+                                <span class="timeline-date" data-i18n="role3_date">August – December 2025</span>
+                            </div>
+                            <p class="timeline-org" data-i18n="role3_org">Ministry of Transmigration, Jakarta</p>
+                            <ul class="timeline-bullets">
+                                <li data-i18n="role3_b1">Supported senior experts in developing a policy paper on multi-stakeholder collaboration for transmigration transformation through literature reviews, policy draft editing, and qualitative survey questionnaire design.</li>
+                            </ul>
+                        </article>
+
+                        <!-- Role 4 -->
+                        <article class="timeline-item">
+                            <span class="timeline-dot"></span>
+                            <div class="timeline-header">
+                                <h4 class="timeline-role" data-i18n="role4_title">Research Assistant</h4>
+                                <span class="timeline-date">2024</span>
+                            </div>
+                            <p class="timeline-org">Faculty of Economics and Business, Universitas Gadjah Mada</p>
+                            <p class="timeline-meta" data-i18n="role4_sup">
+                                Supervisors: Dr. Evi Noor Afifah, Ardyanto Fitrady, Ph.D., &amp; Wisnu Setiadi Nugroho, Ph.D.
+                            </p>
+                            <ul class="timeline-bullets">
+                                <li data-i18n="role4_b1">Contributed to the <em>eFishery Sustainability and Impact Report</em> through microdata cleaning, data visualization, and report preparation.</li>
+                                <li data-i18n="role4_b2">Conducted end-to-end policy evaluation of Indonesia's Specific Natural Gas Pricing Policy using Propensity Score Matching (PSM).</li>
+                            </ul>
+                        </article>
+                    </div>
+                </div>
+
+                <!-- Education -->
+                <div>
+                    <h3 class="subsection-heading" data-i18n="edu_sub">Education</h3>
+                    <div class="edu-grid">
+                        <article class="edu-card">
+                            <h4 class="edu-degree" data-i18n="edu1_deg">Master of Science (MSc) in Economics</h4>
+                            <p class="edu-inst">Universitas Gadjah Mada</p>
+                            <p class="edu-meta">2024 &middot; GPA: 3.53 / 4.00</p>
+                        </article>
+                        <article class="edu-card">
+                            <h4 class="edu-degree" data-i18n="edu2_deg">Bachelor of Economics in Development Economics</h4>
+                            <p class="edu-inst">Universitas Sebelas Maret</p>
+                            <p class="edu-meta">2022 &middot; GPA: 3.67 / 4.00</p>
+                        </article>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- =====================================================
+             4. RESEARCH GRANTS, TRAINING & SKILLS SECTION
+        ====================================================== -->
+        <section id="grants" class="section-block">
+            <div class="section-header">
+                <div>
+                    <h2 class="section-title" data-i18n="grants_sec_title">Research Grants, Training &amp; Skills</h2>
+                    <p class="section-desc" data-i18n="grants_sec_desc">
+                        Competitive research funding, microdata training, technical software, and academic referees.
+                    </p>
+                </div>
+            </div>
+
+            <div class="grants-skills-grid">
+                <!-- Left: Research Grants & Specialized Training -->
+                <div>
+                    <h3 class="subsection-heading" data-i18n="grants_sub">Research Grants</h3>
+                    <ul class="grant-list">
+                        <li class="grant-item">
+                            <div>
+                                <p class="grant-title" data-i18n="g1_title">Faculty Research Grant Recipient</p>
+                                <p class="grant-desc" data-i18n="g1_desc">FEB UGM &mdash; <em>Islamic Education and Mental Health</em> (with Heni Wahyuni, Ph.D. &amp; Eny Sulistyaningrum, Ph.D.).</p>
+                            </div>
+                            <span class="grant-year">2026</span>
+                        </li>
+                        <li class="grant-item">
+                            <div>
+                                <p class="grant-title" data-i18n="g2_title">Faculty Research Grant Recipient</p>
+                                <p class="grant-desc" data-i18n="g2_desc">FEB UGM &mdash; <em>Training and Employment Outcomes</em> (with Dr. Evi Noor Afifah).</p>
+                            </div>
+                            <span class="grant-year">2025</span>
+                        </li>
+                        <li class="grant-item">
+                            <div>
+                                <p class="grant-title" data-i18n="g3_title">Faculty Conference Funding</p>
+                                <p class="grant-desc" data-i18n="g3_desc">FEB UGM &mdash; Presentation at the Asia-Pacific Conference on Economics &amp; Finance (APEF), Singapore.</p>
+                            </div>
+                            <span class="grant-year">2024</span>
+                        </li>
+                    </ul>
+
+                    <h3 class="subsection-heading" style="margin-top: 2rem;" data-i18n="training_sub">Specialized Training</h3>
+                    <div class="grant-item" style="border-bottom: none; padding-bottom: 0;">
+                        <div>
+                            <p class="grant-title" data-i18n="tr_title">Indonesia Microdata Management and Analysis</p>
+                            <p class="grant-desc" data-i18n="tr_desc">Large-scale Indonesian microdata management &amp; econometric analysis covering <strong>IFLS</strong>, <strong>Sakernas</strong>, <strong>Susenas</strong>, and <strong>PODES</strong>.</p>
+                        </div>
+                        <span class="grant-year">2024</span>
+                    </div>
+                </div>
+
+                <!-- Right: Technical Skills & Languages -->
+                <aside class="skills-card">
+                    <h3 class="sub-label" style="font-size: 1.12rem; margin-bottom: 0;" data-i18n="skills_sub">Technical Skills &amp; Languages</h3>
+
+                    <div>
+                        <p class="skill-group-label" data-i18n="sk_soft_label">Econometric &amp; Analytical Software</p>
+                        <div class="skill-pills">
+                            <span class="skill-pill">Stata</span>
+                            <span class="skill-pill">Tableau</span>
+                            <span class="skill-pill">Microsoft Office (Word, Excel, PowerPoint)</span>
+                            <span class="skill-pill">LaTeX (Novice)</span>
+                        </div>
+                    </div>
+
+                    <div>
+                        <p class="skill-group-label" data-i18n="sk_data_label">Indonesian Microdata</p>
+                        <div class="skill-pills">
+                            <span class="skill-pill">IFLS</span>
+                            <span class="skill-pill">Sakernas</span>
+                            <span class="skill-pill">Susenas</span>
+                            <span class="skill-pill">PODES</span>
+                        </div>
+                    </div>
+
+                    <div>
+                        <p class="skill-group-label" data-i18n="sk_lang_label">Languages</p>
+                        <p style="font-size: 0.88rem; color: var(--text-body); line-height: 1.65;" data-i18n="sk_lang_val">
+                            <strong>Indonesian:</strong> Native<br>
+                            <strong>English:</strong> Advanced
+                        </p>
+                    </div>
+                </aside>
+            </div>
+
+            <!-- Academic References -->
+            <div style="margin-top: 2.5rem;">
+                <h3 class="subsection-heading" data-i18n="ref_sub">Academic References</h3>
+                <div class="ref-grid" style="margin-top: 0;">
+                    <article class="ref-card">
+                        <h4 class="ref-name">Heni Wahyuni, S.E., M.Ec.Dev., Ph.D.</h4>
+                        <p class="ref-role" data-i18n="ref1_role">Associate Professor in Health Economics</p>
+                        <p class="ref-dept">Department of Economics, Universitas Gadjah Mada</p>
+                        <div class="ref-email">
+                            <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect width="20" height="16" x="2" y="4" rx="2"/><path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"/></svg>
+                            <a href="mailto:hwahyuni@ugm.ac.id" class="academic-link">hwahyuni@ugm.ac.id</a>
+                        </div>
+                    </article>
+
+                    <article class="ref-card">
+                        <h4 class="ref-name">Eny Sulistyaningrum, S.E., M.A., Ph.D.</h4>
+                        <p class="ref-role" data-i18n="ref2_role">Associate Professor in Education and Economic Development</p>
+                        <p class="ref-dept">Department of Economics, Universitas Gadjah Mada</p>
+                        <div class="ref-email">
+                            <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect width="20" height="16" x="2" y="4" rx="2"/><path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"/></svg>
+                            <a href="mailto:eny@ugm.ac.id" class="academic-link">eny@ugm.ac.id</a>
+                        </div>
+                    </article>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- =========================================================
+         MINIMALIST ACADEMIC FOOTER
+    ========================================================== -->
+    <footer class="site-footer">
+        <div class="container footer-inner">
+            <p>Copyright &copy; 2026 Fauzan Ghazi Alauddin &middot; Department of Economics, Universitas Gadjah Mada</p>
+            <p data-i18n="footer_updated">Last updated: November 2026</p>
+        </div>
+    </footer>
+
+    <!-- =========================================================
+         SELF-CONTAINED VANILLA JAVASCRIPT (ZERO EXTERNAL DEPENDENCIES)
+    ========================================================== -->
+    <script>
+        (function () {
+            'use strict';
+
+            /* ---------------------------------------------------------
+               1. Portrait Photo Fallback Handler ("FGA" SVG Initials)
+            ---------------------------------------------------------- */
+            const portraitImg = document.getElementById('portrait-img');
+            const portraitFallback = document.getElementById('portrait-fallback');
+
+            function showPortraitFallback() {
+                if (portraitImg) portraitImg.style.display = 'none';
+                if (portraitFallback) portraitFallback.classList.add('visible');
+            }
+
+            if (portraitImg) {
+                portraitImg.addEventListener('error', showPortraitFallback);
+                if (portraitImg.complete && portraitImg.naturalWidth === 0) {
+                    showPortraitFallback();
+                }
+            }
+
+            /* ---------------------------------------------------------
+               2. Light / Dark Theme Persistence
+            ---------------------------------------------------------- */
+            const htmlEl = document.documentElement;
+            const themeToggleBtn = document.getElementById('theme-toggle');
+            const iconMoon = document.getElementById('icon-moon');
+            const iconSun = document.getElementById('icon-sun');
+
+            function applyTheme(theme) {
+                if (theme === 'dark') {
+                    htmlEl.classList.add('dark');
+                    iconMoon.style.display = 'none';
+                    iconSun.style.display = 'block';
+                } else {
+                    htmlEl.classList.remove('dark');
+                    iconMoon.style.display = 'block';
+                    iconSun.style.display = 'none';
+                }
+            }
+
+            let savedTheme = null;
+            try {
+                savedTheme = localStorage.getItem('fga_academic_theme');
+            } catch (e) { /* ignore storage restrictions */ }
+
+            if (savedTheme === 'dark' || (!savedTheme && window.matchMedia && window.matchMedia('(prefers-color-scheme: dark)').matches)) {
+                applyTheme('dark');
+            } else {
+                applyTheme('light');
+            }
+
+            themeToggleBtn.addEventListener('click', function () {
+                const nextTheme = htmlEl.classList.contains('dark') ? 'light' : 'dark';
+                applyTheme(nextTheme);
+                try {
+                    localStorage.setItem('fga_academic_theme', nextTheme);
+                } catch (e) { /* ignore */ }
+            });
+
+            /* ---------------------------------------------------------
+               3. Mobile Navigation Drawer
+            ---------------------------------------------------------- */
+            const mobileMenuBtn = document.getElementById('mobile-menu-btn');
+            const mobileDrawer = document.getElementById('mobile-drawer');
+
+            mobileMenuBtn.addEventListener('click', function () {
+                const isOpen = mobileDrawer.classList.toggle('open');
+                mobileMenuBtn.setAttribute('aria-expanded', String(isOpen));
+            });
+
+            mobileDrawer.querySelectorAll('a').forEach(function (link) {
+                link.addEventListener('click', function () {
+                    mobileDrawer.classList.remove('open');
+                    mobileMenuBtn.setAttribute('aria-expanded', 'false');
+                });
+            });
+
+            /* ---------------------------------------------------------
+               4. Publications & Working Papers Dataset (EN & ID)
+            ---------------------------------------------------------- */
+            const publications = [
+                {
+                    id: 'prakerja-2025',
+                    category: 'book',
+                    badge: {
+                        en: 'Book Chapter \u00B7 2025',
+                        id: 'Bab Buku \u00B7 2025'
+                    },
+                    badgeClass: 'badge-book',
+                    title: 'Evaluating the Impact of Prakerja Program on Income and Employment: Evidence from Sakernas Data',
+                    authors: '<strong>Alauddin, F. G.</strong>, &amp; Wahyuni, H. (2025, August)',
+                    venue: {
+                        en: 'In <em>Economics and Finance Readings: Selected Papers from Asia-Pacific Conference on Economics &amp; Finance, 2024</em> (p. 117). Springer Nature.',
+                        id: 'Dalam <em>Economics and Finance Readings: Selected Papers from Asia-Pacific Conference on Economics &amp; Finance, 2024</em> (hlm. 117). Springer Nature.'
+                    },
+                    abstract: {
+                        en: 'This study evaluates the causal impact of Indonesia\u2019s Kartu Prakerja active labor market and digital upskilling program on individual earnings and employment outcomes. Utilizing nationally representative National Labor Force Survey (Sakernas) microdata and quasi-experimental matching and difference-in-differences strategies, we estimate post-training labor market gains across demographic groups, educational attainment levels, and regional labor markets.',
+                        id: 'Studi ini mengevaluasi dampak kausal program kebijakan pasar tenaga kerja aktif dan pelatihan digital Kartu Prakerja di Indonesia terhadap pendapatan individu serta status ketenagakerjaan. Dengan memanfaatkan data mikro Survei Angkatan Kerja Nasional (Sakernas) yang representatif secara nasional serta metode kuasi-eksperimental matching dan difference-in-differences, penelitian ini mengestimasi dampak pascapelatihan di berbagai kelompok demografis, tingkat pendidikan, dan wilayah.'
+                    },
+                    bibtex: '@incollection{alauddin2025prakerja,\n  author    = {Alauddin, Fauzan Ghazi and Wahyuni, Heni},\n  title     = {Evaluating the Impact of Prakerja Program on Income and Employment: Evidence from Sakernas Data},\n  booktitle = {Economics and Finance Readings: Selected Papers from Asia-Pacific Conference on Economics \\& Finance, 2024},\n  pages     = {117},\n  year      = {2025},\n  month     = {August},\n  publisher = {Springer Nature}\n}'
+                },
+                {
+                    id: 'food-insecurity-2026',
+                    category: 'review',
+                    badge: {
+                        en: 'Under Review \u00B7 2026',
+                        id: 'Dalam Proses Review \u00B7 2026'
+                    },
+                    badgeClass: 'badge-review',
+                    title: 'Beyond Account Ownership: Does Financial Inclusion Actually Reduce Food Insecurity? Evidence from Indonesia',
+                    authors: 'Yasmin Alang, Jamilatuzzahro, and <strong>Fauzan Ghazi Alauddin</strong>',
+                    venue: {
+                        en: 'Working Paper (Under Review, 2026).',
+                        id: 'Kertas Kerja / Working Paper (Dalam Proses Review, 2026).'
+                    },
+                    abstract: {
+                        en: 'Although formal financial account ownership has expanded substantially across Indonesia, whether account access translates into tangible improvements in household food security remains an open empirical question. Using Indonesian household microdata, this paper distinguishes between passive account ownership and active utilization of formal savings, credit, and digital payment instruments to identify their causal effects on mitigating household food insecurity.',
+                        id: 'Meskipun kepemilikan rekening keuangan formal telah meningkat pesat di Indonesia, sejauh mana akses rekening tersebut berdampak nyata pada ketahanan pangan rumah tangga masih menjadi pertanyaan empiris. Menggunakan data mikro rumah tangga Indonesia, studi ini membedakan antara kepemilikan rekening pasif dan pemanfaatan aktif instrumen tabungan, kredit, serta pembayaran digital formal untuk mengidentifikasi efek kausalnya dalam mengurangi kerawanan pangan rumah tangga.'
+                    },
+                    bibtex: '@unpublished{alang2026beyond,\n  author = {Alang, Yasmin and Jamilatuzzahro and Alauddin, Fauzan Ghazi},\n  title  = {Beyond Account Ownership: Does Financial Inclusion Actually Reduce Food Insecurity? Evidence from Indonesia},\n  year   = {2026},\n  note   = {Under Review}\n}'
+                },
+                {
+                    id: 'digitalization-asia-2026',
+                    category: 'review',
+                    badge: {
+                        en: 'Under Review \u00B7 2026',
+                        id: 'Dalam Proses Review \u00B7 2026'
+                    },
+                    badgeClass: 'badge-review',
+                    title: 'How Does Digitalization Address Financial Inequality? Micro-Level Evidence from Asian Countries',
+                    authors: 'Jamilatuzzahro, <strong>Fauzan Ghazi Alauddin</strong>, Yasmin Alang, and Romi Bhakti Hartarto',
+                    venue: {
+                        en: 'Working Paper (Under Review, 2026).',
+                        id: 'Kertas Kerja / Working Paper (Dalam Proses Review, 2026).'
+                    },
+                    abstract: {
+                        en: 'This paper investigates the distributional consequences of digital financial adoption across developing and emerging Asian economies. Drawing on multi-country individual microdata, we examine whether mobile money and digital financial services narrow structural disparities in financial access and resilience across income quintiles, gender, and urban-rural divides.',
+                        id: 'Artikel ini mengkaji konsekuensi distribusional dari adopsi keuangan digital di negara-negara berkembang Asia. Dengan memanfaatkan data mikro individu lintas negara, penelitian ini mengevaluasi apakah layanan keuangan digital dan uang seluler mampu mempersempit kesenjangan struktural dalam akses dan ketahanan finansial antar kelompok pendapatan, gender, serta wilayah perkotaan-perdesaan.'
+                    },
+                    bibtex: '@unpublished{jamilatuzzahro2026digitalization,\n  author = {Jamilatuzzahro and Alauddin, Fauzan Ghazi and Alang, Yasmin and Hartarto, Romi Bhakti},\n  title  = {How Does Digitalization Address Financial Inequality? Micro-Level Evidence from Asian Countries},\n  year   = {2026},\n  note   = {Under Review}\n}'
+                },
+                {
+                    id: 'training-wages-2026',
+                    category: 'wip',
+                    badge: {
+                        en: 'Work in Progress \u00B7 2025\u20132026',
+                        id: 'Penelitian Berjalan \u00B7 2025\u20132026'
+                    },
+                    badgeClass: 'badge-wip',
+                    title: "Training, Wage Dynamics, and Job Quality: Evidence from Indonesia's Post-Pandemic Recovery",
+                    authors: '<strong>Fauzan Ghazi Alauddin</strong> &amp; Dr. Evi Noor Afifah, S.E., M.S.E.',
+                    venue: {
+                        en: 'Funded by FEB UGM Faculty Research Grant; manuscript under preparation.',
+                        id: 'Didanai oleh Hibah Penelitian Fakultas FEB UGM; manuskrip dalam tahap penyusunan.'
+                    },
+                    abstract: {
+                        en: 'Supported by the FEB UGM Faculty Research Grant, this study analyzes how vocational and digital skill training shapes wage trajectories, formal sector transition, and overall job quality during Indonesia\u2019s post-pandemic labor market recovery using longitudinal and cross-sectional labor microdata.',
+                        id: 'Didukung oleh Hibah Penelitian Fakultas FEB UGM, studi ini menganalisis bagaimana partisipasi pelatihan vokasi dan keterampilan digital memengaruhi dinamika upah, transisi ke sektor formal, dan kualitas pekerjaan selama pemulihan pasar tenaga kerja pascapandemi di Indonesia.'
+                    },
+                    bibtex: '@unpublished{alauddin2026training,\n  author = {Alauddin, Fauzan Ghazi and Afifah, Evi Noor},\n  title  = {Training, Wage Dynamics, and Job Quality: Evidence from Indonesia\'s Post-Pandemic Recovery},\n  year   = {2026},\n  note   = {Work in Progress, FEB UGM Faculty Research Grant}\n}'
+                }
+            ];
+
+            /* ---------------------------------------------------------
+               5. Bilingual Dictionary (English / Bahasa Indonesia)
+            ---------------------------------------------------------- */
+            const i18n = {
+                en: {
+                    nav_about: 'About',
+                    nav_research: 'Research',
+                    nav_experience: 'Experience',
+                    nav_grants: 'Grants & Skills',
+                    btn_cv: 'Download CV (PDF)',
+                    btn_email: 'Email Me',
+                    hero_subtitle: 'M.Sc. in Economics \u00B7 Research Assistant & Administrator, FEB Universitas Gadjah Mada',
+                    hero_bio: 'Master of Science in Economics graduate from Universitas Gadjah Mada with a strong research background in Development Economics, Labor Economics, and Impact Evaluation. Experienced in microdata analysis using causal inference methods, with emerging research interests in Environmental and Health Economics. Aspiring academic seeking a lecturer role to contribute to student mentorship and empirical economic research.',
+                    interests_label: 'Research Interests',
+                    tag_dev: 'Development Economics',
+                    tag_labor: 'Labor Economics',
+                    tag_impact: 'Impact Evaluation & Causal Inference',
+                    tag_env: 'Environmental Economics',
+                    tag_health: 'Health Economics',
+                    news_heading: 'News & Updates',
+                    news_1: 'Awarded FEB UGM Faculty Research Grant on <em>Islamic Education and Mental Health</em> and joined as Research Assistant at FEB Universitas Gadjah Mada.',
+                    news_2: 'Two co-authored working papers on financial inclusion, food insecurity, and digitalization across Asian countries currently under peer review.',
+                    news_3: 'Published book chapter <em>"Evaluating the Impact of Prakerja Program on Income and Employment: Evidence from Sakernas Data"</em> in <strong>Springer Nature</strong>.',
+                    research_title: 'Research & Publications',
+                    research_desc: 'Published book chapters, working papers under review, and ongoing empirical research.',
+                    filter_all: 'All',
+                    filter_book: 'Book Chapter',
+                    filter_review: 'Under Review',
+                    filter_wip: 'Work in Progress',
+                    abstract_label: 'Abstract',
+                    copy_bib: 'Copy BibTeX',
+                    copied_bib: 'Copied!',
+                    exp_edu_title: 'Experience & Education',
+                    exp_edu_desc: 'Academic research appointments, policy advisory experience, and academic degrees.',
+                    exp_sub: 'Academic & Research Experience',
+                    role1_title: 'Research Assistant',
+                    role1_date: '15 April 2026 \u2013 Present',
+                    role1_sup: 'Supervisors: Heni Wahyuni, S.E., M.Ec.Dev., Ph.D. & Eny Sulistyaningrum, S.E., M.A., Ph.D.',
+                    role1_b1: 'Conducted end-to-end research analysis on the impact of Islamic education attendance on mental health, covering data entry, data cleaning, econometric analysis, and manuscript preparation.',
+                    role2_title: 'Research Administrator',
+                    role2_date: '30 July 2025 \u2013 30 April 2027',
+                    role2_sup: 'Supervisor: Eny Sulistyaningrum, S.E., M.A., Ph.D.',
+                    role2_b1: 'Managed project reporting, financial administration, and institutional coordination with partner universities and external stakeholders.',
+                    role3_title: 'Expert Assistant',
+                    role3_date: 'August \u2013 December 2025',
+                    role3_org: 'Ministry of Transmigration, Jakarta',
+                    role3_b1: 'Supported senior experts in developing a policy paper on multi-stakeholder collaboration for transmigration transformation through literature reviews, policy draft editing, and qualitative survey questionnaire design.',
+                    role4_title: 'Research Assistant',
+                    role4_sup: 'Supervisors: Dr. Evi Noor Afifah, Ardyanto Fitrady, Ph.D., & Wisnu Setiadi Nugroho, Ph.D.',
+                    role4_b1: 'Contributed to the <em>eFishery Sustainability and Impact Report</em> through microdata cleaning, data visualization, and report preparation.',
+                    role4_b2: "Conducted end-to-end policy evaluation of Indonesia's Specific Natural Gas Pricing Policy using Propensity Score Matching (PSM).",
+                    edu_sub: 'Education',
+                    edu1_deg: 'Master of Science (MSc) in Economics',
+                    edu2_deg: 'Bachelor of Economics in Development Economics',
+                    grants_sec_title: 'Research Grants, Training & Skills',
+                    grants_sec_desc: 'Competitive research funding, microdata training, technical software, and academic referees.',
+                    grants_sub: 'Research Grants',
+                    g1_title: 'Faculty Research Grant Recipient',
+                    g1_desc: 'FEB UGM \u2014 <em>Islamic Education and Mental Health</em> (with Heni Wahyuni, Ph.D. & Eny Sulistyaningrum, Ph.D.).',
+                    g2_title: 'Faculty Research Grant Recipient',
+                    g2_desc: 'FEB UGM \u2014 <em>Training and Employment Outcomes</em> (with Dr. Evi Noor Afifah).',
+                    g3_title: 'Faculty Conference Funding',
+                    g3_desc: 'FEB UGM \u2014 Presentation at the Asia-Pacific Conference on Economics & Finance (APEF), Singapore.',
+                    training_sub: 'Specialized Training',
+                    tr_title: 'Indonesia Microdata Management and Analysis',
+                    tr_desc: 'Large-scale Indonesian microdata management & econometric analysis covering <strong>IFLS</strong>, <strong>Sakernas</strong>, <strong>Susenas</strong>, and <strong>PODES</strong>.',
+                    skills_sub: 'Technical Skills & Languages',
+                    sk_soft_label: 'Econometric & Analytical Software',
+                    sk_data_label: 'Indonesian Microdata',
+                    sk_lang_label: 'Languages',
+                    sk_lang_val: '<strong>Indonesian:</strong> Native<br><strong>English:</strong> Advanced',
+                    ref_sub: 'Academic References',
+                    ref1_role: 'Associate Professor in Health Economics',
+                    ref2_role: 'Associate Professor in Education and Economic Development',
+                    footer_updated: 'Last updated: November 2026'
+                },
+                id: {
+                    nav_about: 'Tentang',
+                    nav_research: 'Riset',
+                    nav_experience: 'Pengalaman',
+                    nav_grants: 'Hibah & Keahlian',
+                    btn_cv: 'Unduh CV (PDF)',
+                    btn_email: 'Kirim Email',
+                    hero_subtitle: 'M.Sc. Ilmu Ekonomi \u00B7 Asisten Peneliti & Administrator Riset, FEB Universitas Gadjah Mada',
+                    hero_bio: 'Lulusan Master of Science (M.Sc.) Ilmu Ekonomi dari Universitas Gadjah Mada dengan latar belakang riset yang kuat di bidang Ekonomi Pembangunan, Ekonomi Ketenagakerjaan, dan Evaluasi Dampak Kebijakan. Berpengalaman dalam analisis data mikro menggunakan metode inferensi kausal, dengan minat penelitian yang berkembang pada bidang Ekonomi Lingkungan dan Ekonomi Kesehatan. Calon akademisi yang bercita-cita berkarier sebagai dosen untuk berkontribusi dalam pembimbingan mahasiswa dan penelitian ekonomi empiris.',
+                    interests_label: 'Minat Penelitian',
+                    tag_dev: 'Ekonomi Pembangunan',
+                    tag_labor: 'Ekonomi Ketenagakerjaan',
+                    tag_impact: 'Evaluasi Dampak & Inferensi Kausal',
+                    tag_env: 'Ekonomi Lingkungan',
+                    tag_health: 'Ekonomi Kesehatan',
+                    news_heading: 'Berita & Pembaruan',
+                    news_1: 'Menerima Hibah Penelitian Fakultas FEB UGM untuk riset <em>Pendidikan Islam dan Kesehatan Mental</em> serta bergabung sebagai Asisten Peneliti di FEB Universitas Gadjah Mada.',
+                    news_2: 'Dua kertas kerja bersama mengenai inklusi keuangan, kerawanan pangan, dan digitalisasi di negara-negara Asia saat ini sedang dalam proses review.',
+                    news_3: 'Menerbitkan bab buku <em>"Evaluating the Impact of Prakerja Program on Income and Employment: Evidence from Sakernas Data"</em> di <strong>Springer Nature</strong>.',
+                    research_title: 'Riset & Publikasi',
+                    research_desc: 'Bab buku terbit, kertas kerja dalam proses review, serta proyek penelitian empiris berjalan.',
+                    filter_all: 'Semua',
+                    filter_book: 'Bab Buku',
+                    filter_review: 'Dalam Review',
+                    filter_wip: 'Penelitian Berjalan',
+                    abstract_label: 'Abstrak',
+                    copy_bib: 'Salin BibTeX',
+                    copied_bib: 'Tersalin!',
+                    exp_edu_title: 'Pengalaman & Pendidikan',
+                    exp_edu_desc: 'Posisi penelitian akademik, asistensi kebijakan publik, dan riwayat pendidikan.',
+                    exp_sub: 'Pengalaman Akademik & Penelitian',
+                    role1_title: 'Research Assistant (Asisten Peneliti)',
+                    role1_date: '15 April 2026 \u2013 Sekarang',
+                    role1_sup: 'Pembimbing: Heni Wahyuni, S.E., M.Ec.Dev., Ph.D. & Eny Sulistyaningrum, S.E., M.A., Ph.D.',
+                    role1_b1: 'Melakukan analisis penelitian menyeluruh mengenai dampak partisipasi pendidikan Islam terhadap kesehatan mental, mencakup entri data, pembersihan data, analisis ekonometrika, dan penyusunan manuskrip.',
+                    role2_title: 'Research Administrator (Administrator Riset)',
+                    role2_date: '30 Juli 2025 \u2013 30 April 2027',
+                    role2_sup: 'Pembimbing: Eny Sulistyaningrum, S.E., M.A., Ph.D.',
+                    role2_b1: 'Mengelola pelaporan proyek, administrasi keuangan, serta koordinasi kelembagaan dengan universitas mitra dan pemangku kepentingan eksternal.',
+                    role3_title: 'Expert Assistant (Asisten Tenaga Ahli)',
+                    role3_date: 'Agustus \u2013 Desember 2025',
+                    role3_org: 'Kementerian Transmigrasi, Jakarta',
+                    role3_b1: 'Mendukung tenaga ahli senior dalam menyusun naskah kebijakan kolaborasi multipihak untuk transformasi transmigrasi melalui tinjauan literatur, penyuntingan draf kebijakan, dan perancangan kuesioner survei kualitatif.',
+                    role4_title: 'Research Assistant (Asisten Peneliti)',
+                    role4_sup: 'Pembimbing: Dr. Evi Noor Afifah, Ardyanto Fitrady, Ph.D., & Wisnu Setiadi Nugroho, Ph.D.',
+                    role4_b1: 'Berkontribusi pada <em>eFishery Sustainability and Impact Report</em> melalui pembersihan data mikro, visualisasi data, dan penyusunan laporan.',
+                    role4_b2: 'Melakukan evaluasi kebijakan menyeluruh terhadap Kebijakan Harga Gas Bumi Tertentu (HGBT) di Indonesia menggunakan metode Propensity Score Matching (PSM).',
+                    edu_sub: 'Pendidikan',
+                    edu1_deg: 'Master of Science (M.Sc.) Ilmu Ekonomi',
+                    edu2_deg: 'Sarjana Ekonomi (S.E.) Ekonomi Pembangunan',
+                    grants_sec_title: 'Hibah Riset, Pelatihan & Keahlian',
+                    grants_sec_desc: 'Pendanaan riset kompetitif, pelatihan data mikro, perangkat lunak teknis, dan referensi akademik.',
+                    grants_sub: 'Hibah Penelitian',
+                    g1_title: 'Penerima Hibah Penelitian Fakultas',
+                    g1_desc: 'FEB UGM \u2014 <em>Islamic Education and Mental Health</em> (bersama Heni Wahyuni, Ph.D. & Eny Sulistyaningrum, Ph.D.).',
+                    g2_title: 'Penerima Hibah Penelitian Fakultas',
+                    g2_desc: 'FEB UGM \u2014 <em>Training and Employment Outcomes</em> (bersama Dr. Evi Noor Afifah).',
+                    g3_title: 'Pendanaan Konferensi Fakultas',
+                    g3_desc: 'FEB UGM \u2014 Presentasi pada Asia-Pacific Conference on Economics & Finance (APEF), Singapura.',
+                    training_sub: 'Pelatihan Khusus',
+                    tr_title: 'Manajemen dan Analisis Data Mikro Indonesia',
+                    tr_desc: 'Pengelolaan dan analisis ekonometrika data mikro Indonesia berskala besar meliputi <strong>IFLS</strong>, <strong>Sakernas</strong>, <strong>Susenas</strong>, dan <strong>PODES</strong>.',
+                    skills_sub: 'Keahlian Teknis & Bahasa',
+                    sk_soft_label: 'Perangkat Lunak Ekonometrika & Analisis',
+                    sk_data_label: 'Data Mikro Indonesia',
+                    sk_lang_label: 'Bahasa',
+                    sk_lang_val: '<strong>Bahasa Indonesia:</strong> Penutur Asli<br><strong>Bahasa Inggris:</strong> Mahir (Advanced)',
+                    ref_sub: 'Referensi Akademik',
+                    ref1_role: 'Associate Professor dalam Ekonomi Kesehatan',
+                    ref2_role: 'Associate Professor dalam Ekonomi Pendidikan dan Pembangunan',
+                    footer_updated: 'Pembaruan terakhir: November 2026'
+                }
+            };
+
+            let currentLang = 'en';
+            let activeFilter = 'all';
+
+            /* ---------------------------------------------------------
+               6. Render Publications & Interactive Filter Tabs
+            ---------------------------------------------------------- */
+            const filterBarEl = document.getElementById('filter-bar');
+            const pubListEl = document.getElementById('pub-list');
+
+            function renderFilters() {
+                const counts = {
+                    all: publications.length,
+                    book: publications.filter(function (p) { return p.category === 'book'; }).length,
+                    review: publications.filter(function (p) { return p.category === 'review'; }).length,
+                    wip: publications.filter(function (p) { return p.category === 'wip'; }).length
+                };
+
+                const tabs = [
+                    { key: 'all', label: i18n[currentLang].filter_all + ' (' + counts.all + ')' },
+                    { key: 'book', label: i18n[currentLang].filter_book + ' (' + counts.book + ')' },
+                    { key: 'review', label: i18n[currentLang].filter_review + ' (' + counts.review + ')' },
+                    { key: 'wip', label: i18n[currentLang].filter_wip + ' (' + counts.wip + ')' }
+                ];
+
+                filterBarEl.innerHTML = tabs.map(function (tab) {
+                    const activeClass = activeFilter === tab.key ? 'active' : '';
+                    return '<button type="button" role="tab" aria-selected="' + (activeFilter === tab.key) + '" class="filter-btn ' + activeClass + '" data-filter="' + tab.key + '">' + tab.label + '</button>';
+                }).join('');
+
+                filterBarEl.querySelectorAll('.filter-btn').forEach(function (btn) {
+                    btn.addEventListener('click', function () {
+                        activeFilter = btn.getAttribute('data-filter');
+                        renderResearch();
+                    });
+                });
+            }
+
+            function renderResearch() {
+                renderFilters();
+
+                const visible = activeFilter === 'all'
+                    ? publications
+                    : publications.filter(function (p) { return p.category === activeFilter; });
+
+                pubListEl.innerHTML = visible.map(function (item) {
+                    return (
+                        '<article class="pub-card">' +
+                            '<span class="pub-badge ' + item.badgeClass + '">' + item.badge[currentLang] + '</span>' +
+                            '<h3 class="pub-title">' + item.title + '</h3>' +
+                            '<p class="pub-authors">' + item.authors + '</p>' +
+                            '<p class="pub-venue">' + item.venue[currentLang] + '</p>' +
+                            '<div class="pub-actions">' +
+                                '<button type="button" class="pub-toggle-btn" data-pub="' + item.id + '" data-panel="abstract" aria-expanded="false">[Abstract]</button>' +
+                                '<button type="button" class="pub-toggle-btn" data-pub="' + item.id + '" data-panel="bibtex" aria-expanded="false">[BibTeX]</button>' +
+                            '</div>' +
+                            '<div id="panel-' + item.id + '-abstract" class="pub-panel abstract-panel">' +
+                                '<span class="abstract-label">' + i18n[currentLang].abstract_label + '</span>' +
+                                item.abstract[currentLang] +
+                            '</div>' +
+                            '<div id="panel-' + item.id + '-bibtex" class="pub-panel bibtex-panel">' +
+                                '<button type="button" class="copy-bib-btn" data-copy="' + item.id + '">' + i18n[currentLang].copy_bib + '</button>' +
+                                '<pre id="bib-code-' + item.id + '" class="bibtex-pre">' + item.bibtex + '</pre>' +
+                            '</div>' +
+                        '</article>'
+                    );
+                }).join('');
+
+                // Attach toggle handlers for [Abstract] and [BibTeX]
+                pubListEl.querySelectorAll('.pub-toggle-btn').forEach(function (btn) {
+                    btn.addEventListener('click', function () {
+                        const pubId = btn.getAttribute('data-pub');
+                        const panelType = btn.getAttribute('data-panel');
+                        const otherType = panelType === 'abstract' ? 'bibtex' : 'abstract';
+
+                        const targetPanel = document.getElementById('panel-' + pubId + '-' + panelType);
+                        const otherPanel = document.getElementById('panel-' + pubId + '-' + otherType);
+                        const siblingBtns = btn.parentElement.querySelectorAll('.pub-toggle-btn');
+
+                        if (otherPanel) otherPanel.classList.remove('open');
+                        siblingBtns.forEach(function (b) {
+                            if (b !== btn) {
+                                b.classList.remove('open');
+                                b.setAttribute('aria-expanded', 'false');
+                            }
+                        });
+
+                        const isNowOpen = targetPanel.classList.toggle('open');
+                        btn.classList.toggle('open', isNowOpen);
+                        btn.setAttribute('aria-expanded', String(isNowOpen));
+                    });
+                });
+
+                // Attach one-click Copy BibTeX handlers
+                pubListEl.querySelectorAll('.copy-bib-btn').forEach(function (copyBtn) {
+                    copyBtn.addEventListener('click', function () {
+                        const pubId = copyBtn.getAttribute('data-copy');
+                        const preEl = document.getElementById('bib-code-' + pubId);
+                        if (!preEl) return;
+
+                        const textToCopy = preEl.textContent;
+                        const textarea = document.createElement('textarea');
+                        textarea.value = textToCopy;
+                        textarea.style.position = 'fixed';
+                        textarea.style.opacity = '0';
+                        document.body.appendChild(textarea);
+                        textarea.select();
+
+                        try {
+                            document.execCommand('copy');
+                            copyBtn.textContent = i18n[currentLang].copied_bib;
+                            setTimeout(function () {
+                                copyBtn.textContent = i18n[currentLang].copy_bib;
+                            }, 1800);
+                        } catch (err) {
+                            if (navigator.clipboard && navigator.clipboard.writeText) {
+                                navigator.clipboard.writeText(textToCopy);
+                                copyBtn.textContent = i18n[currentLang].copied_bib;
+                                setTimeout(function () {
+                                    copyBtn.textContent = i18n[currentLang].copy_bib;
+                                }, 1800);
+                            }
+                        }
+
+                        document.body.removeChild(textarea);
+                    });
+                });
+            }
+
+            /* ---------------------------------------------------------
+               7. Bilingual EN / ID Language Switcher
+            ---------------------------------------------------------- */
+            const langToggleBtn = document.getElementById('lang-toggle');
+
+            function applyLanguage(lang) {
+                currentLang = lang;
+                document.documentElement.lang = lang;
+
+                document.querySelectorAll('[data-i18n]').forEach(function (el) {
+                    const key = el.getAttribute('data-i18n');
+                    if (i18n[lang] && i18n[lang][key]) {
+                        el.innerHTML = i18n[lang][key];
+                    }
+                });
+
+                renderResearch();
+            }
+
+            langToggleBtn.addEventListener('click', function () {
+                applyLanguage(currentLang === 'en' ? 'id' : 'en');
+            });
+
+            // Initial render
+            renderResearch();
+        })();
+    </script>
+</body>
+</html>
